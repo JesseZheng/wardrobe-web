@@ -1,9 +1,13 @@
 U²-Net (U²-NetP), Qin et al., Pattern Recognition, 2020.
 Project: https://github.com/xuebinqin/U-2-Net
 License: Apache-2.0 (U2NET-LICENSE.txt)
-Unmodified ONNX weights from rembg:
+Upstream ONNX model from rembg:
 https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
-SHA-256: 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+Upstream SHA-256: 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+
+Modified for Wardrobe: variable spatial dimensions and only the fused
+segmentation output retained. Original weights unchanged.
+Distributed SHA-256: 45a418d093971ea7957151fa113834ba43be28d191281a44d63f34259715de60
 
 ONNX Runtime Web 1.24.3
 https://github.com/microsoft/onnxruntime
